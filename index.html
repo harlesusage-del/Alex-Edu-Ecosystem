@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Academy Ecosystem</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BOOT SCREEN -->
+  <div id="boot-screen">
+    <div class="boot-content">
+      <div class="boot-logo">AAE</div>
+      <div id="boot-lines"></div>
+      <span class="cursor">▋</span>
+    </div>
+  </div>
+
+  <!-- NAME INPUT SCREEN -->
+  <div id="name-screen" class="hidden">
+    <div class="name-card">
+      <div class="name-card-label">ALEX ACADEMY ECOSYSTEM</div>
+      <h2>Siapa Anda?</h2>
+      <p class="name-sub">Masukkan nama Anda untuk melanjutkan ke dalam sistem.</p>
+      <div class="input-wrap">
+        <input type="text" id="name-input" placeholder="Nama lengkap Anda..." autocomplete="off" />
+        <button id="name-submit">MASUK</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN APP -->
+  <div id="app" class="hidden">
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar">
+      <div class="sidebar-brand">AAE</div>
+      <nav class="sidebar-nav">
+        <button class="nav-btn active" data-section="dashboard">
+          <span class="nav-icon">◈</span>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-btn" data-section="schedule">
+          <span class="nav-icon">◉</span>
+          <span>Jadwal</span>
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <button id="logout-btn" title="Logout">⏏</button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+      <!-- HERO -->
+      <section id="hero">
+        <div class="hero-text">
+          <h1 id="greeting">Welcome back, User.</h1>
+          <div class="system-sig">Alex Academy Ecosystem</div>
+        </div>
+        <div class="temporal-engine">
+          <div id="clock-date" class="clock-date"></div>
+          <div id="clock-time" class="clock-time"></div>
+          <div id="theme-label" class="theme-label"></div>
+        </div>
+      </section>
+
+      <!-- TODAY OVERVIEW -->
+      <section id="today-section" class="content-section">
+        <div class="section-header">
+          <span class="section-tag">HARI INI</span>
+          <h2 class="section-title">Jadwal Aktif</h2>
+        </div>
+        <div id="today-grid" class="today-grid"></div>
+        <div id="today-empty" class="empty-state hidden">
+          <span class="empty-icon">◌</span>
+          <p>Tidak ada kelas hari ini. Waktu untuk istirahat.</p>
+        </div>
+      </section>
+
+      <!-- SUBJECTS GRID -->
+      <section id="schedule-section" class="content-section">
+        <div class="section-header">
+          <span class="section-tag">SEMESTER GENAP 2025/2026</span>
+          <h2 class="section-title">Semua Mata Kuliah</h2>
+        </div>
+        <div id="subjects-grid" class="subjects-grid"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- SUBJECT DETAIL MODAL -->
+  <div id="modal-overlay" class="hidden">
+    <div id="modal-panel">
+      <button id="modal-close">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
